@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+margin: 0;
+padding: 0;   
+box-sizing: border-box;
+font-family: "Figtree", sans-serif; 
+}
+body {
+    background-color: hsl(47, 88%, 63%);
+}
+.container {
+    width: 50%;
+    margin: 40px auto ;
+    background-color: hsl(0, 0%, 100%);
+    padding: 15px;
+    border: 1px solid hsl(0, 0%, 7%);
+    border-radius: 15px;
+    box-shadow:  10px 10px hsl(0, 0%, 7%);
+}
+.img-cont img {
+  width: 100%;
+  border-radius: 10px;
+}
+.blog-prev {
+margin: 20px 0 ;
+}
+button {
+color: hsl(0, 0%, 7%);
+padding: 5px 7px ;
+margin-bottom: 10px;
+background-color: hsl(47, 88%, 63%);
+border: none;
+border-radius: 3px;
+font-weight: 800;
+}
+button:hover {
+background-color: blue;
+color: white;
+}
+.pub {
+color: hsl(0, 0%, 42%);
+font-weight: 600;
+padding-bottom: 10px;
+}
+h2 {
+color: hsl(0, 0%, 7%);
+font-weight: 900;
+font-size: large;
+}
+h2:hover {
+color: hsl(47, 88%, 63%);
+cursor: pointer;
+}
+.sec-pub {
+color: hsl(0, 0%, 42%);
+padding: 15px 0px;
+font-weight: 460;
+}
+.author-info {
+display: flex;
+align-items: center;
+gap: 15px;
+padding-top: 10px;
+}
+.author-info img {
+width: 25px;
+border-radius: 50%;
+}
+.author-info p {
+color: hsl(0, 0%, 7%);
+font-weight: 800;
+}
+a {
+text-decoration: none;
+}
+@media screen and (min-width:750px) { 
+    .container {
+    width: 25%;
+    }
+}
+
+
