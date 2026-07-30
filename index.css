@@ -35,7 +35,6 @@ font-weight: 800;
 }
 button:hover {
 background-color: blue;
-color: white;
 }
 .pub {
 color: hsl(0, 0%, 42%);
@@ -56,6 +55,9 @@ color: hsl(0, 0%, 42%);
 padding: 15px 0px;
 font-weight: 460;
 }
+.sec-pub a:hover {
+color: blue;
+}
 .author-info {
 display: flex;
 align-items: center;
@@ -72,6 +74,10 @@ font-weight: 800;
 }
 a {
 text-decoration: none;
+}
+a:hover {
+color:white;
+font-weight: 800;
 }
 @media screen and (min-width:750px) { 
     .container {
